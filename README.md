@@ -1,8 +1,8 @@
 # Awesome Agentic Chip Design
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-153-2563eb)](#contents)
-[![Last updated](https://img.shields.io/badge/last_updated-2026--10--30-0f766e)](CHANGELOG.md)
+[![Papers](https://img.shields.io/badge/papers-154-2563eb)](#contents)
+[![Last updated](https://img.shields.io/badge/last_updated-2026--12--16-0f766e)](CHANGELOG.md)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/license-CC0_1.0-lightgrey)](LICENSE)
 
@@ -99,10 +99,11 @@ For an introduction, start with [perspectives and surveys](#surveys), follow a r
 
 ## Recent Papers
 
-Selected papers from October 2026. Dates refer to the initial paper version; collection updates are recorded in the [changelog](CHANGELOG.md).
+Selected papers from October and December 2026. Dates refer to the initial paper version; collection updates are recorded in the [changelog](CHANGELOG.md).
 
 | Paper date | Work                                         | Topic                                                     |
 | ---------- | -------------------------------------------- | --------------------------------------------------------- |
+| 2026-12    | [ArchEval v1](#paper-2612-21142)             | Open-ended computer architecture design for AI agents     |
 | 2026-10    | [TACS-RF](#paper-2610-31882)                 | Tool-driven RF/mmWave circuit synthesis                  |
 | 2026-10    | [CorrectRTL](#paper-2610-24977)              | Decomposed RTL generation and self-correction; ScaleBench |
 | 2026-10    | [ArchAgent](#paper-2610-23724)               | Hierarchical heterogeneous-system exploration             |
@@ -169,6 +170,12 @@ Locate a method by the hardware artifact or design decision it changes. Digital-
 <a id="specification-and-architecture"></a>
 
 #### 2.1.1. Specification, Architecture, and Hardware–Software Co-Design
+
+<a id="paper-2612-21142"></a>
+
+- **[Evaluating AI Agents on Open-Ended Computer Architecture Design](https://arxiv.org/abs/2612.21142)**  
+  `arXiv 2026-12` · `Benchmark` · [Code](https://github.com/billwang485/ArchEval-Bench)  
+  ArchEval v1 evaluates AI agents on 15 open-ended computer architecture tasks by testing their designs in simulation on held-out workloads.
 
 <a id="paper-2610-23724"></a>
 
