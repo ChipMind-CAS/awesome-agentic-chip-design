@@ -1262,6 +1262,7 @@ Focus: verification planning, tool execution, debugging, and RTL sign-off. Relat
 - **[ChipAgents RCA: Autonomous ASIC Root Cause Analysis](https://chipagents.ai/blogs/chipagents-rca)**
   `Official technical blog 2025-11-05` · `Waveform-guided debugging`
   Presents a waveform-query engine, a multi-agent prover–verifier loop, and self-consistency ranking for tracing failures across RTL, testbenches, logs, and waveforms. Includes vendor case studies and evaluation discussion.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 <a id="industry-cognichip"></a>
 
