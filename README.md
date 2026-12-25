@@ -1,3 +1,5 @@
+# This repo will no longer be maintained and has been moved to: https://github.com/TileChips/awesome-agentic-chip-design
+
 # Awesome Agentic Chip Design
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
